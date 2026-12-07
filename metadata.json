@@ -1,0 +1,6 @@
+{
+  "name": "Maple Street Bakery",
+  "description": "Maple Street Bakery — Made with Warmth. A family-owned bakery in Manchester, UK serving freshly baked bread, cakes and pastries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
